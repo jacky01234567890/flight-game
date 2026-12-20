@@ -1,3 +1,11 @@
+// Emberwing Courier — entry point for the make.fun best-flight-game bounty.
+// The game itself lives in game/index.html: a single self-contained page that renders a
+// golden-hour island in software 3D on a plain canvas, with a chase view and a cockpit
+// view, twelve glowing rings to fly through, and a harbour runway to take off from and
+// land back on. This program only hands the game in: it stages game/ and screenshots/
+// into the output directory and writes the dossier the judge reads.
+console.log('Emberwing Courier: staging the flight game and its screenshots.');
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
